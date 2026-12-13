@@ -1,4 +1,4 @@
-# Independent Public-Data Reanalysis of HDAC and Sirtuin Antagonism in Influenza A Virus Infection
+# Reanalysis of HDAC and Sirtuin Antagonism in Influenza A Virus Infection
 
 **Manuscript:** *Independent public-data reanalysis of HDAC and sirtuin antagonism in influenza A virus infection: what replicates, what does not, and what the data cannot resolve*  
 **Authors:** Aref Movaqar¹,², Saeid Amel Jamehdar¹,²\*  
